@@ -75,7 +75,7 @@ const TypewriterText = ({
                 width: '3px',
                 height: '1.1em',
                 marginLeft: '4px',
-                marginTop: '3px',
+                verticalAlign: 'middle',
                 animation: 'professionalBlink 1.2s ease-in-out infinite'
               }}
             />
@@ -89,7 +89,7 @@ const TypewriterText = ({
                 width: '3px',
                 height: '1.1em',
                 marginLeft: '4px',
-                marginTop: '3px',
+                verticalAlign: 'middle',
                 animation: 'professionalBlink 1.2s ease-in-out infinite'
               }}
             />

@@ -69,26 +69,26 @@ const TypewriterText = ({
           {/* مؤشر أثناء الكتابة */}
           {lineIndex === currentLineIndex && !isCompleted && showCursor && (
             <span 
+              className="fancy-cursor"
               style={{
                 display: 'inline-block',
-                width: '2px',
-                height: '0.9em',
-                backgroundColor: '#D97706',
-                marginLeft: '2px',
-                animation: 'blink 1s infinite'
+                width: '4px',
+                height: '1em',
+                marginLeft: '3px',
+                animation: 'fancyBlink 1.5s ease-in-out infinite'
               }}
             />
           )}
-          {/* مؤشر متحرك في نهاية آخر سطر بعد انتهاء الكتابة */}
+          {/* مؤشر متحرك فاخر في نهاية آخر سطر بعد انتهاء الكتابة */}
           {lineIndex === lines.length - 1 && isCompleted && showCursor && (
             <span 
+              className="fancy-cursor final-cursor"
               style={{
                 display: 'inline-block',
-                width: '2px',
-                height: '0.9em',
-                backgroundColor: '#D97706',
-                marginLeft: '2px',
-                animation: 'blink 1s infinite'
+                width: '4px',
+                height: '1em',
+                marginLeft: '3px',
+                animation: 'fancyPulse 2s ease-in-out infinite'
               }}
             />
           )}

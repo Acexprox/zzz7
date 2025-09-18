@@ -88,7 +88,7 @@ const TypewriterText = ({
                 width: '3px',
                 height: '1.1em',
                 marginLeft: '4px',
-                animation: 'professionalPulse 1.8s ease-in-out infinite'
+                animation: 'professionalBlink 1.2s ease-in-out infinite'
               }}
             />
           )}

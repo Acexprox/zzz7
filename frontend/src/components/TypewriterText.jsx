@@ -164,14 +164,14 @@ const TypewriterText = ({
               opacity: 1; 
               transform: scaleY(1);
               box-shadow: 
-                0 0 10px rgba(217, 119, 6, 0.5),
+                0 0 10px rgba(59, 130, 246, 0.5),
                 inset 0 1px 0 rgba(255, 255, 255, 0.4);
             }
             50% { 
               opacity: 0.3; 
               transform: scaleY(0.9);
               box-shadow: 
-                0 0 6px rgba(217, 119, 6, 0.3),
+                0 0 6px rgba(59, 130, 246, 0.3),
                 inset 0 1px 0 rgba(255, 255, 255, 0.2);
             }
           }

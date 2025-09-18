@@ -192,7 +192,7 @@ const HomePage = () => {
  {/* مساحة بيضاء فارغة للجوال فقط - تم تقليلها بسبب العنوان الأكبر */}
 
  <div className="block sm:hidden h-6"></div>
- <p className="hero-subtitle text-4xl sm:text-2xl lg:text-3xl text-gray-700 mb-0 sm:mb-8 leading-tight font-semibold">
+ <p className="hero-subtitle text-2xl sm:text-2xl lg:text-3xl text-gray-700 mb-0 sm:mb-8 leading-relaxed font-semibold">
  حلول دفع إلكترونية سريعة وآمنة<br className="block sm:hidden" />
 <span className="block sm:inline"> تلبي احتياجاتك المالية اليومية بكل سهولة وثقة</span>
  </p>

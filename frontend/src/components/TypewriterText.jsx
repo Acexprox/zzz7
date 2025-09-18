@@ -127,19 +127,19 @@ const TypewriterText = ({
           
           .final-professional {
             background: linear-gradient(180deg, 
-              #d97706 0%, 
-              #f59e0b 50%, 
-              #d97706 100%);
+              #1e3a8a 0%, 
+              #3b82f6 50%, 
+              #1e40af 100%);
             box-shadow: 
-              0 0 10px rgba(217, 119, 6, 0.5),
+              0 0 10px rgba(59, 130, 246, 0.5),
               inset 0 1px 0 rgba(255, 255, 255, 0.4);
           }
           
           .final-professional::before {
             background: linear-gradient(180deg, 
-              rgba(217, 119, 6, 0.2) 0%, 
-              rgba(245, 158, 11, 0.3) 50%, 
-              rgba(217, 119, 6, 0.2) 100%);
+              rgba(59, 130, 246, 0.2) 0%, 
+              rgba(30, 64, 175, 0.3) 50%, 
+              rgba(59, 130, 246, 0.2) 100%);
           }
           
           @keyframes professionalBlink {

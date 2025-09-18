@@ -192,9 +192,8 @@ const HomePage = () => {
  {/* مساحة بيضاء فارغة للجوال فقط - تم تقليلها بسبب العنوان الأكبر */}
 
  <div className="block sm:hidden h-6"></div>
- <p className="hero-subtitle text-2xl sm:text-2xl lg:text-3xl text-gray-700 mb-0 sm:mb-8 leading-relaxed font-semibold">
- حلول دفع إلكترونية سريعة وآمنة<br className="block sm:hidden" />
-<span className="block sm:inline"> تلبي احتياجاتك المالية اليومية بكل سهولة وثقة</span>
+ <p className="hero-subtitle text-4xl sm:text-2xl lg:text-3xl text-gray-700 mb-0 sm:mb-8 leading-tight font-semibold">
+ نضع بين يديك تجربة مالية مبتكرة ومصممة لتلبية معاملاتك اليومية بأعلى درجات الكفاءة وترتقي بأسلوبك المالي الرقمي إلى مستوى جديد من الراحة والثقة.
  </p>
  {/* زر ابدأ مشروعك الآن فقط في الجوال - تم نقله للأسفل */}
  

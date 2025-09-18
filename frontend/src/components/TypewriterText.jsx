@@ -66,7 +66,21 @@ const TypewriterText = ({
       {lines.map((_, lineIndex) => (
         <div key={lineIndex} style={{ minHeight: '1.2em' }}>
           {displayedLines[lineIndex]}
+          {/* مؤشر أثناء الكتابة */}
           {lineIndex === currentLineIndex && !isCompleted && showCursor && (
+            <span 
+              style={{
+                display: 'inline-block',
+                width: '2px',
+                height: '0.9em',
+                backgroundColor: '#D97706',
+                marginLeft: '2px',
+                animation: 'blink 1s infinite'
+              }}
+            />
+          )}
+          {/* مؤشر متحرك في نهاية آخر سطر بعد انتهاء الكتابة */}
+          {lineIndex === lines.length - 1 && isCompleted && showCursor && (
             <span 
               style={{
                 display: 'inline-block',

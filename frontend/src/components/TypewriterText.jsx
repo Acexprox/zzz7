@@ -96,95 +96,83 @@ const TypewriterText = ({
       ))}
       <style dangerouslySetInnerHTML={{
         __html: `
-          .fancy-cursor {
-            background: linear-gradient(45deg, 
-              #FFD700 0%, 
-              #FFA500 25%, 
-              #FF6347 50%, 
-              #FF1493 75%, 
-              #9932CC 100%);
-            border-radius: 2px;
+          .professional-cursor {
+            background: linear-gradient(180deg, 
+              #1e3a8a 0%, 
+              #3b82f6 50%, 
+              #1e40af 100%);
+            border-radius: 1px;
             position: relative;
             box-shadow: 
-              0 0 10px rgba(255, 215, 0, 0.8),
-              0 0 20px rgba(255, 165, 0, 0.6),
-              0 0 30px rgba(255, 99, 71, 0.4);
-          }
-          
-          .fancy-cursor::before {
-            content: '';
-            position: absolute;
-            top: -2px;
-            left: -1px;
-            right: -1px;
-            bottom: -2px;
-            background: linear-gradient(45deg, 
-              #FFD700, #FFA500, #FF6347, #FF1493, #9932CC);
-            border-radius: 3px;
-            z-index: -1;
-            opacity: 0.3;
-            filter: blur(3px);
-          }
-          
-          .final-cursor {
+              0 0 8px rgba(59, 130, 246, 0.4),
+              inset 0 1px 0 rgba(255, 255, 255, 0.3);
             transform-origin: center;
           }
           
-          @keyframes fancyBlink {
-            0%, 50% { 
+          .professional-cursor::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -1px;
+            right: -1px;
+            bottom: 0;
+            background: linear-gradient(180deg, 
+              rgba(59, 130, 246, 0.2) 0%, 
+              rgba(30, 64, 175, 0.3) 50%, 
+              rgba(59, 130, 246, 0.2) 100%);
+            border-radius: 2px;
+            z-index: -1;
+            filter: blur(2px);
+          }
+          
+          .final-professional {
+            background: linear-gradient(180deg, 
+              #d97706 0%, 
+              #f59e0b 50%, 
+              #d97706 100%);
+            box-shadow: 
+              0 0 10px rgba(217, 119, 6, 0.5),
+              inset 0 1px 0 rgba(255, 255, 255, 0.4);
+          }
+          
+          .final-professional::before {
+            background: linear-gradient(180deg, 
+              rgba(217, 119, 6, 0.2) 0%, 
+              rgba(245, 158, 11, 0.3) 50%, 
+              rgba(217, 119, 6, 0.2) 100%);
+          }
+          
+          @keyframes professionalBlink {
+            0%, 60% { 
               opacity: 1; 
               transform: scaleY(1);
               box-shadow: 
-                0 0 10px rgba(255, 215, 0, 0.8),
-                0 0 20px rgba(255, 165, 0, 0.6),
-                0 0 30px rgba(255, 99, 71, 0.4);
+                0 0 8px rgba(59, 130, 246, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
             }
-            51%, 100% { 
-              opacity: 0.3; 
-              transform: scaleY(0.8);
+            61%, 100% { 
+              opacity: 0.2; 
+              transform: scaleY(0.95);
               box-shadow: 
-                0 0 5px rgba(255, 215, 0, 0.4),
-                0 0 10px rgba(255, 165, 0, 0.3),
-                0 0 15px rgba(255, 99, 71, 0.2);
+                0 0 4px rgba(59, 130, 246, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
             }
           }
           
-          @keyframes fancyPulse {
+          @keyframes professionalPulse {
             0%, 100% { 
               opacity: 1; 
-              transform: scaleY(1) scaleX(1);
+              transform: scaleY(1);
               box-shadow: 
-                0 0 15px rgba(255, 215, 0, 1),
-                0 0 30px rgba(255, 165, 0, 0.8),
-                0 0 45px rgba(255, 99, 71, 0.6),
-                0 0 60px rgba(255, 20, 147, 0.4);
-            }
-            25% { 
-              opacity: 0.8; 
-              transform: scaleY(1.2) scaleX(1.5);
-              box-shadow: 
-                0 0 20px rgba(255, 215, 0, 0.9),
-                0 0 40px rgba(255, 165, 0, 0.7),
-                0 0 60px rgba(255, 99, 71, 0.5),
-                0 0 80px rgba(255, 20, 147, 0.3);
+                0 0 10px rgba(217, 119, 6, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.4);
             }
             50% { 
-              opacity: 0.9; 
-              transform: scaleY(0.8) scaleX(1.2);
+              opacity: 0.3; 
+              transform: scaleY(0.9);
               box-shadow: 
-                0 0 25px rgba(255, 215, 0, 0.95),
-                0 0 50px rgba(255, 165, 0, 0.75),
-                0 0 75px rgba(255, 99, 71, 0.55),
-                0 0 100px rgba(255, 20, 147, 0.35);
-            }
-            75% { 
-              opacity: 0.7; 
-              transform: scaleY(1.1) scaleX(0.8);
-              box-shadow: 
-                0 0 18px rgba(255, 215, 0, 0.85),
-                0 0 35px rgba(255, 165, 0, 0.65),
-                0 0 55px rgba(255, 99, 71, 0.45),
-                0 0 75px rgba(255, 20, 147, 0.25);
+                0 0 6px rgba(217, 119, 6, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
             }
           }
         `
